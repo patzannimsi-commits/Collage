@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #c56ef7;
+     min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1{
+    text-emphasis: center;
+    margin-bottom: 30px;
+    color: white;
+}
+
+.galeria{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.foto{
+    width: 180px;
+    background: white;
+    padding: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: all 0.4s;
+}
+
+.foto img{
+    width: 100%;
+    display: block;
+}
+
+.foto:hover{
+    transform: rotate(0deg) scale(1.15) !important;
+    z-index: 999;
+}
+
+.foto1{
+     top:20px; left:20px; transform:rotate(-15deg);
+}
+
+.foto2{
+     top:10px; left:180px; transform:rotate(12deg);
+}
+.foto3{ 
+    top:40px; left:340px; transform:rotate(-10deg);
+}
+.foto4{ 
+    top:20px; left:520px; transform:rotate(15deg);
+}
+
+.foto5{
+    top:220px; left:80px; transform:rotate(10deg);
+}
+.foto6{
+     top:200px; left:250px; transform:rotate(-12deg);
+}
+.foto7{ 
+    top:230px; left:430px; transform:rotate(8deg);
+}
+.foto8{
+     top:220px; left:610px; transform:rotate(-15deg);
+    }
+
+.foto9{ 
+    top:420px; left:20px; transform:rotate(-8deg);
+}
+.foto10{
+     top:430px; left:220px; transform:rotate(14deg);
+}
+.foto11{
+     top:400px; left:420px; transform:rotate(-12deg);
+}
+.foto12{
+     top:430px; left:620px; transform:rotate(10deg);
+}
+
+@media (max-width: 600px){
+    .galeria{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .foto{
+        width: 180px;
+    }
+}
